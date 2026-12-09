@@ -5,9 +5,8 @@
 
 ### 🧑‍💻 About me
 - 🎓 **BS Artificial Intelligence** at **Air University, Islamabad** (2023 to 2027)
-- 🔭 Currently working on **[current project]**
 - 🩺 Interested in AI for healthcare, RAG chatbots and deep learning on audio
-- 📫 Reach me at **[email / LinkedIn]**
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/faraz-kashif-b53b35292)
 
 ### 🚀 Featured projects
 | Project | What it does | Stack |
