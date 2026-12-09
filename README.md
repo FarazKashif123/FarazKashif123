@@ -29,8 +29,4 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 ### 📊 GitHub stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=FarazKashif123&show_icons=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarazKashif123&layout=compact&hide_border=true" />
-</p>
-<img src="https://streak-stats.demolab.com?user=FarazKashif123&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=FarazKashif123&theme=dark&hide_border=true" />
